@@ -36,7 +36,7 @@
 		"better-sqlite3": "^13.2.0",
 		"drizzle-orm": "^0.45.4",
 		"fflate": "^0.8.3",
-		"hono": "^4.13.23",
+		"hono": "^5.0.2",
 		"ipaddr.js": "^2.5.0",
 		"pdf-lib": "^1.17.1",
 		"react": "^19.3.1",
