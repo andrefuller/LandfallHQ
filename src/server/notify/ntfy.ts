@@ -2,8 +2,7 @@ import type { Deps } from '../http/context.js';
 import { readSettings } from '../settings.js';
 
 export type PushResult =
-	| { ok: true }
-	| { ok: false; error: 'not_configured' | 'unreachable' | 'rejected' };
+	{ ok: true } | { ok: false; error: 'not_configured' | 'unreachable' | 'rejected' };
 
 const TIMEOUT_MS = 10_000;
 
