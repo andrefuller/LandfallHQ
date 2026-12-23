@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Pinned by digest (spec §4). Dependabot (.github/dependabot.yml) bumps both FROM lines together;
 # it can't follow an ARG in FROM, so the image is written out in full in each.
-FROM node:24.23.0-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS base
+FROM node:24.24.0-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS base
 WORKDIR /app
 RUN npm install -g pnpm@12.15.0 && npm cache clean --force
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -14,7 +14,7 @@ RUN pnpm build
 FROM base AS prod-deps
 RUN pnpm install --frozen-lockfile --prod
 
-FROM node:24.23.0-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS run
+FROM node:24.24.0-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS run
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=8090 DATABASE_PATH=/data/landfall.db
 WORKDIR /app
 COPY --from=prod-deps /app/node_modules ./node_modules
