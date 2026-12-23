@@ -22,8 +22,7 @@ export type Generate = (a: {
 
 export type { AiError };
 export type AiResult<T> =
-	| { ok: true; data: T }
-	| { ok: false; error: AiError; provider: AiProvider };
+	{ ok: true; data: T } | { ok: false; error: AiError; provider: AiProvider };
 
 export const aiErrorStatus = (e: AiError): 409 | 502 =>
 	e === 'ai_no_key' || e === 'ai_bad_key' ? 409 : 502;

@@ -94,9 +94,4 @@ export type GoogleStatus = {
 
 /** `?error=` codes the callback redirects with. */
 export type GoogleConnectError =
-	| 'state'
-	| 'denied'
-	| 'exchange'
-	| 'scopes'
-	| 'profile'
-	| 'logged_out';
+	'state' | 'denied' | 'exchange' | 'scopes' | 'profile' | 'logged_out';
