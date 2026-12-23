@@ -2,6 +2,17 @@
 
 Versions up to 0.16.1 were developed in a private repository, so their entries have no pull request or commit links.
 
+## [0.17.1](https://github.com/andrefuller/LandfallHQ/compare/v0.17.0...v0.17.1) (2026-12-23)
+
+
+### Fixes
+
+* **deps:** bump binwiederhier/ntfy from v2.38.3 to v2.38.4 in the compose-images group ([#63](https://github.com/andrefuller/LandfallHQ/issues/63)) ([6aece9d](https://github.com/andrefuller/LandfallHQ/commit/6aece9d71bd25f56d4f07121ad1f0f4e1fb178ce))
+* **deps:** bump hono from 4.13.23 to 5.0.3 ([#69](https://github.com/andrefuller/LandfallHQ/issues/69)) ([0c0be9d](https://github.com/andrefuller/LandfallHQ/commit/0c0be9dd65f8891a76a6a3a01d84120f06435f6a))
+* **deps:** bump node from 24.23.0-bookworm-slim to 24.24.0-bookworm-slim in the images group ([#65](https://github.com/andrefuller/LandfallHQ/issues/65)) ([41721cc](https://github.com/andrefuller/LandfallHQ/commit/41721cc8654c9879f0f54dbdd2cff4c71be56ee6))
+* **deps:** bump the production-dependencies group with 4 updates ([#67](https://github.com/andrefuller/LandfallHQ/issues/67)) ([14a9992](https://github.com/andrefuller/LandfallHQ/commit/14a99927e0813f160282c0cab14a607b3c2e0afe))
+* **deps:** bump unpdf from 2.2.3 to 3.1.0 ([#68](https://github.com/andrefuller/LandfallHQ/issues/68)) ([4b187b1](https://github.com/andrefuller/LandfallHQ/commit/4b187b187b2d9668209c136f2d7b9859a0a0f996))
+
 ## [0.17.0](https://github.com/andrefuller/LandfallHQ/compare/v0.16.3...v0.17.0) (2026-12-12)
 
 
