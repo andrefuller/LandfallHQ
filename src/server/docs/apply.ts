@@ -99,8 +99,7 @@ export function appliedInfo(db: Reader, jobId: number): AppliedInfo | null {
 }
 
 type DocState =
-	| { state: 'none' | 'unapproved' | 'blocked'; row: null }
-	| { state: 'ok'; row: VersionRow };
+	{ state: 'none' | 'unapproved' | 'blocked'; row: null } | { state: 'ok'; row: VersionRow };
 
 /**
  * The newest version of `kind`: usable only when approved (an edit after approving un-readies

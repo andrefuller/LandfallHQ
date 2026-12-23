@@ -27,8 +27,7 @@ export type Converse = (
 ) => Promise<{ output: unknown; inputTokens: number; outputTokens: number }>;
 
 export type ChatResult<T> =
-	| { ok: true; data: T }
-	| { ok: false; error: AiError | 'ai_no_tools'; provider: AiProvider };
+	{ ok: true; data: T } | { ok: false; error: AiError | 'ai_no_tools'; provider: AiProvider };
 
 /** Lookup steps per answer (spec limits); a retry gets its own. */
 const MAX_STEPS = 8;
