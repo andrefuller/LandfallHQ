@@ -2,6 +2,15 @@
 
 Versions up to 0.16.1 were developed in a private repository, so their entries have no pull request or commit links.
 
+## [0.17.2](https://github.com/andrefuller/LandfallHQ/compare/v0.17.1...v0.17.2) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump binwiederhier/ntfy ([#76](https://github.com/andrefuller/LandfallHQ/issues/76)) ([4fc752f](https://github.com/andrefuller/LandfallHQ/commit/4fc752f546df0cc697d6cacafdb1816e33724a80))
+* **deps:** bump node from `115c028` to `57701ab` in the images group ([#72](https://github.com/andrefuller/LandfallHQ/issues/72)) ([55e4765](https://github.com/andrefuller/LandfallHQ/commit/55e47651252ef1ec1d9fa0e6b45f3c71fbbb89cf))
+* **deps:** bump the production-dependencies group across 1 directory with 6 updates ([#78](https://github.com/andrefuller/LandfallHQ/issues/78)) ([33afbed](https://github.com/andrefuller/LandfallHQ/commit/33afbed88e99f67717fb8a81c5176dd13fab9093))
+
 ## [0.17.1](https://github.com/andrefuller/LandfallHQ/compare/v0.17.0...v0.17.1) (2026-12-23)
 
 
