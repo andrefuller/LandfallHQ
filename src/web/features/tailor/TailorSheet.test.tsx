@@ -395,7 +395,7 @@ describe('TailorSheet', () => {
 						? empty({ generating: true })
 						: { ...ACME_RESPONSE },
 		});
-		await waitFor(() => expect(resumeGets()).toBe(1));
+		expect(await screen.findByText('Drafting your resume…')).toBeInTheDocument();
 		answer = 'fail';
 		vi.advanceTimersByTime(2000);
 		expect(await screen.findByText("Couldn't load the tailored resume.")).toBeInTheDocument();
